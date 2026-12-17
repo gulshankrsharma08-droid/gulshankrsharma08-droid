@@ -11,9 +11,9 @@
 
 🚀 Open to Software Development Internships, Fresher IT Jobs, and Entry-Level Opportunities at IT companies and startups.
 ## 🛠 Skills
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
 ![FastAPI](https://img.shields.io/badge/FastAPI-092E20?style=for-the-badge&logo=FastAPI&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9C?style=for-the-badge&logo=C&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9C?style=for-the-badge&logo=c&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
