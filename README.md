@@ -11,17 +11,11 @@
 
 🚀 Open to Software Development Internships, Fresher IT Jobs, and Entry-Level Opportunities at IT companies and startups.
 ## 🛠 Skills
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<details>
-<summary>🐍 <b>Python Projects</b> ▼</summary>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
  
-<br>
+### 🚀 AI Documents Analysis
  
-### 🚀 My Python Projects
- 
-1. 📊 https://github.com/gulshankrsharma08-droid/student-result-checker
- 
-2. 🤖 https://github.com/gulshankrsharma08-droid/ai-document-analyst
- 
+1. 🤖 https://github.com/gulshankrsharma08-droid/ai-document-analyst 
 </details>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-092E20?style=for-the-badge&logo=FastAPI&logoColor=white)
